@@ -11,6 +11,13 @@
 
 Generates fake test data for filling forms during QA. Stdlib only. Card numbers are Luhn-valid TEST numbers (Visa 4… test range) — not real cards.
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="TestDataGen screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
