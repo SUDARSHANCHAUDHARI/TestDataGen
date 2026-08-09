@@ -11,6 +11,15 @@
 
 Generates fake test data for filling forms during QA. Stdlib only. Card numbers are Luhn-valid TEST numbers (Visa 4… test range) — not real cards.
 
+## Installation
+
+Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+
+```bash
+git clone https://github.com/SUDARSHANCHAUDHARI/TestDataGen.git
+cd TestDataGen
+```
+
 ## Usage
 
 ```bash
@@ -21,6 +30,10 @@ python3 test_data_gen.py --about
 ## Requirements
 
 - Python 3 (standard library only — no dependencies)
+
+## Tools catalog
+
+Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
