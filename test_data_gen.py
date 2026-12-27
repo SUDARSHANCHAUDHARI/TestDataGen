@@ -24,7 +24,7 @@ LAST = ["Chen", "Patel", "Kim", "Silva", "Novak", "Haddad", "Ito", "Ali", "Reyes
 STREETS = ["Maple", "Oak", "Sukhumvit", "River", "Hill", "Sunset", "Pine", "Market"]
 CITIES = ["Bangkok", "Austin", "Lisbon", "Berlin", "Pune", "Osaka", "Cairo", "Quito"]
 ABOUT = ("\n  TestDataGen v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 
 
 # Published Visa test numbers (Luhn-valid, never issued to a real cardholder).
